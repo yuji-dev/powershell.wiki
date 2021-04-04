@@ -1,4 +1,4 @@
-#Capture html files 
+`#Capture html files 
 $URL = (Get-Content "autocapture_url.txt") -as [string[]]
  
 $ie = New-Object -ComObject InternetExplorer.Application
@@ -33,4 +33,4 @@ foreach($url in $URL){
 
 }
 
-$ie.Quit();
+$ie.Quit();`
